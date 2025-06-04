@@ -1,7 +1,7 @@
 # 📚 Cold Chain Platform – Documentation
 
 ## 📖 Overview
-- [Introduction](./Home.md)
+- [Introduction](./Home)
 
 ## 🌐 Platform Pages
 - [Main Dashboard](./Platform-Main-Page.md)
