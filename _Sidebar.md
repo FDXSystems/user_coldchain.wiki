@@ -2,8 +2,6 @@
 
 ## 📖 Overview
 - [Introduction](./Home.md)
-- [User Roles](./User-Roles.md)
-- [How It Works](./How-It-Works.md)
 
 ## 🌐 Platform Pages
 - [Main Dashboard](./Platform-Main-Page.md)
