@@ -4,7 +4,7 @@
 - [Introduction](./Home)
 
 ## 🌐 Platform Pages
-- [Main Dashboard](./Platform-Main-Page.md)
+- [Main Dashboard](./Platform-Main-Page)
 - [TAG Inventory](./Platform-TAG-Inventory.md)
 - [Gateway Administration](./Platform-Gateway-Administration.md)
 - [Company Administration](./Platform-Company-Administration.md)
