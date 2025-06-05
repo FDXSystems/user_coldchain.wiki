@@ -56,23 +56,5 @@ Clicking on a TAG opens the detailed monitoring view.
 
 ---
 
-## 🛠 Sensor Management View
-
-### 🔍 Search & Filter
-- **TID**: Sensor identifier
-- **Tracking Number**: Logistics reference (optional)
-- **Company**: Auto-filled
-- Pagination for navigation
-
-### 🧾 Sensor Cards
-- **TID** (e.g., `AAA_49`)
-- **Tracking Number** (editable)
-- **Manufacturer**: Always `Axzon`
-- Action icons:
-  - ⚙️ Settings
-  - ✏️ Edit
-  - 🗑️ Delete
-- ✅ Checkbox: for batch actions
-
 
 ---
