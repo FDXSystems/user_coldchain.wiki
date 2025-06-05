@@ -36,7 +36,7 @@ Clicking on a TAG opens the detailed monitoring view.
 <img src="https://github.com/FDXSystems/user_coldchain/blob/main/img/1.1.chart_tag.png" width="600" alt="Dashboard Overview">
 
 ### 📈 Temperature Chart
-- **Black Line**: Real-time readings
+- **Black Line**: historic readings
 - **Green Dashed Lines**: Threshold limits (e.g., -10°C, +10°C)
 - **Red Markers**: Out-of-range readings
 - **Blue Zoom Selector**: Time range control
@@ -45,7 +45,8 @@ Clicking on a TAG opens the detailed monitoring view.
 - Most recent critical values
 - Temperature + timestamp
 - Pagination for older data
-- Threshold limits configured in each tag:
+- Threshold limits configured in each tag.
+-Download CSV temperature.
 
 
 ### 🧊 TAG List
