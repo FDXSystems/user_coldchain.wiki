@@ -2,7 +2,10 @@
 
 ## 🏠 Dashboard Overview
 
-After login, users land on the **dashboard**, which shows real-time monitoring and system health.
+After login, users land on the **dashboard**, which shows all TAG avilable and status.
+
+<img src="https://github.com/FDXSystems/user_coldchain/blob/main/img/1.overview.png?raw=true" width="600" alt="Dashboard Overview">
+
 
 ### 🔷 Status Summary Cards
 - **High Temp**: TAGs with temperature above threshold
@@ -27,7 +30,10 @@ Each card is clickable and filters the list below.
 
 ## 📊 Temperature Monitoring View
 
+
 Clicking on a TAG opens the detailed monitoring view.
+
+<img src="https://github.com/FDXSystems/user_coldchain/blob/main/img/1.1.chart_tag.png" width="600" alt="Dashboard Overview">
 
 ### 📈 Temperature Chart
 - **Black Line**: Real-time readings
@@ -39,9 +45,8 @@ Clicking on a TAG opens the detailed monitoring view.
 - Most recent critical values
 - Temperature + timestamp
 - Pagination for older data
-- Filter buttons:
-  - 🔴 `+10° Max`
-  - 🔵 `-10° Min`
+- Threshold limits configured in each tag:
+
 
 ### 🧊 TAG List
 - Repeated at the bottom
@@ -68,9 +73,5 @@ Clicking on a TAG opens the detailed monitoring view.
   - 🗑️ Delete
 - ✅ Checkbox: for batch actions
 
-### ➕ Add New Sensor
-- Fill in TID (required)
-- Optional: Tracking number
-- Click `ADD` to register
 
 ---
