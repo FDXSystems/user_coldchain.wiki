@@ -2,6 +2,8 @@
 
 This section describes how to manage RFID gateways in the **Cold Chain Platform** through basic **CRUD** (Create, Read, Update, Delete) operations.
 
+<img src="https://github.com/FDXSystems/user_coldchain/blob/main/img/3.gateway_config.png" width="600" alt="Dashboard Overview">
+
 
 ---
 
@@ -9,7 +11,7 @@ This section describes how to manage RFID gateways in the **Cold Chain Platform*
 
 To add a new gateway:
 
-1. Use the **left panel** labeled `Axzon`.
+1. Use the **left panel** labeled.
 2. Fill in the following fields:
    - **Topic** (required)
    - **Device** (optional)
