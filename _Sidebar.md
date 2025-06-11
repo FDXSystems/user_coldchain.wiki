@@ -10,13 +10,12 @@
 - [Company Administration](./Platform-Company-Administration)
 
 ## ⚙️ Configuration & Setup
-- [Sensor (TAG) Management](./Sensor-Management.md)
-- [MQTT Topic Configuration](./MQTT-Topics.md)
-- [Tracking Number Association](./Tracking-Association.md)
+- [MQTT Topic Configuration](./MQTT-Topics)
+
 
 ## 📊 Data & Reports
-- [Temperature Monitoring](./Temperature-Monitoring.md)
-- [Downloadable Reports](./Downloadable-Reports.md)
+- [Temperature Monitoring](./Temperature-Monitoring)
+- [Downloadable Reports](./Downloadable-Reports)
 
 ## 🛠 Support
 - [FAQ](./FAQ.md)
