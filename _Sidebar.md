@@ -17,6 +17,13 @@
 - [Temperature Monitoring](./Temperature-Monitoring)
 - [Downloadable Reports](./Downloadable-Reports)
 
+## 🛠OPUS data generator
+- [FAQ](./FAQ.md)
+
+## 🛠 Support
+- [FAQ](./FAQ.md)
+- [Contact Support](./Support.md)
+
 ## 🛠 Support
 - [FAQ](./FAQ.md)
 - [Contact Support](./Support.md)
