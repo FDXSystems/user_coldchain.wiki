@@ -46,8 +46,8 @@ This generator creates configuration files (`OpusStatus.json`) to simulate tempe
 ```text
 temperature = A * sin(time) + B + C
 
-- **A: Sine wave amplitude
+- A: Sine wave amplitude
 
-- **B: Offset/base temperature
+- B: Offset/base temperature
 
-- **C: Random noise (between 0 and C)
+- C: Random noise (between 0 and C)
