@@ -1,5 +1,5 @@
 # ❄️ ColdChain Platform – FAQ  
-**Powered by OPUS TAG RFID | In Development**
+**In Development**
 
 ---
 
