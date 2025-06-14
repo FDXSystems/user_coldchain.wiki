@@ -18,7 +18,7 @@
 - [Downloadable Reports](./Downloadable-Reports)
 
 ## 🛠OPUS data generator
-- [FAQ](./FAQ.md)
+- [DATA JSON GENERATOR](.//OPUS-JSON-data-Generator)
 
 ## 🛠 Support
 - [FAQ](./FAQ.md)
