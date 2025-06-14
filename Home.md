@@ -8,7 +8,7 @@ This platform is built for companies that depend on cold chain logistics, such a
 > Before continuing to navigate this platform or using the ColdChain system, we strongly recommend that you [read the FAQ](./FAQ) to understand how it works, what hardware it requires, and how to get involved as a partner or user.
 
 
-> 📘 **ONLINE PLATAFORM:**  
+ 📘 **ONLINE PLATAFORM:**  
 https://coldchain.fdx.systems/
 
 company: demo_company
