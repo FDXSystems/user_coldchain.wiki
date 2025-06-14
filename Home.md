@@ -4,6 +4,12 @@ Welcome to the **Cold Chain Platform**, a web-based system designed to monitor, 
 
 This platform is built for companies that depend on cold chain logistics, such as food, pharmaceuticals, biotech, and industrial supply chains — where temperature control is critical.
 
+https://coldchain.fdx.systems/
+
+company: demo_company
+User: demo@demo.com
+Password: demo123
+
 ---
 
 ## 🚀 What You Can Do with the Platform.
