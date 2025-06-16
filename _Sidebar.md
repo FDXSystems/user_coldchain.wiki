@@ -2,7 +2,7 @@
 
 ## 📖 Overview
 - [Introduction](./Home)
--[FDX ColdChain Architecture](./FDX ColdChain Architecture)
+- [FDX ColdChain Architecture](./FDX-ColdChain-Architecture-Overview)
 
 ## 🌐 Platform Pages
 - [Main Dashboard](./Platform-Main-Page)
