@@ -2,6 +2,7 @@
 
 This diagram illustrates the end-to-end architecture of the **FDX ColdChain Platform**, which enables real-time temperature monitoring of critical commodities across global supply chains.
 
+![](https://github.com/FDXSystems/user_coldchain/blob/main/img/architecture.png)
 ---
 
 ## 🔧 Core Components
